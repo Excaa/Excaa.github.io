@@ -1,0 +1,453 @@
+{
+    "setups": [
+        {
+            "prompt": "In an attempt to boost workplace morale, the boss organized a team-building exercise involving ___."
+        },
+        {
+            "prompt": "The new reality TV show features celebrities competing in ___ for charity."
+        },
+        {
+            "prompt": "After years of research, scientists have finally discovered that the key to a long and happy life is ___."
+        },
+        {
+            "prompt": "During the zombie apocalypse, survivors quickly learned that ___ was the most effective weapon against the undead."
+        },
+        {
+            "prompt": "In an alternate universe, the president's latest executive order requires all citizens to engage in daily activities involving ___."
+        },
+        {
+            "prompt": "To spice up their love life, couples are now turning to ___ therapy."
+        },
+        {
+            "prompt": "The latest fashion trend involves accessorizing with ___ for that extra flair."
+        },
+        {
+            "prompt": "In an effort to reduce stress, therapists now recommend daily doses of ___."
+        },
+        {
+            "prompt": "The secret ingredient in Grandma's famous cookies is ___, giving them that extra kick."
+        },
+        {
+            "prompt": "In the future, schools will replace traditional textbooks with lessons on ___ to better prepare students for the real world."
+        },
+        {
+            "prompt": "After a failed career as a superhero, I turned to a life of crime, specializing in ___."
+        },
+        {
+            "prompt": "To make the family reunion more interesting, Grandma brought out her collection of ___."
+        },
+        {
+            "prompt": "The real reason the circus went bankrupt was their ill-fated decision to incorporate ___ into the act."
+        },
+        {
+            "prompt": "The theme for this year's office holiday party is 'Surviving ___ in the workplace.'"
+        },
+        {
+            "prompt": "In an attempt to make school lunches more exciting, the cafeteria now offers a daily special called 'Mystery Meat and ___.'"
+        },
+        {
+            "prompt": "I won the 'Worst Date Ever' award after my date surprised me with a bouquet of ___."
+        },
+        {
+            "prompt": "In the dystopian future, children's bedtime stories will include tales of ___ to toughen them up."
+        },
+        {
+            "prompt": "I accidentally sent my resume with a cover letter detailing my skills in ___ to a potential employer."
+        },
+        {
+            "prompt": "The latest horror movie features a monster that terrorizes victims by only speaking in phrases like ___."
+        },
+        {
+            "prompt": "I knew my pet was special when it started exhibiting a talent for predicting ___."
+        },
+        {
+            "prompt": "In my will, I bequeath my prized possessions: my collection of ___ and ___ to the highest bidder."
+        },
+        {
+            "prompt": "I finally found the perfect recipe for disaster: mixing ___ with a dash of ___."
+        },
+        {
+            "prompt": "To lighten the mood at the funeral, we played a slideshow featuring the dearly departed's greatest moments in ___ and ___."
+        },
+        {
+            "prompt": "I impress my dates by showing off my unique talent for combining ___ and ___ during romantic dinners."
+        },
+        {
+            "prompt": "My therapist suggested I cope with stress by indulging in a hobby, so I've taken up ___ and ___."
+        },
+        {
+            "prompt": "My secret to a successful marriage? A healthy dose of ___ and a sprinkle of ___."
+        },
+        {
+            "prompt": "I knew my life had hit rock bottom when I found myself living in a cardboard box filled with ___ and ___."
+        },
+        {
+            "prompt": "In the post-apocalyptic world, the currency is no longer money but rather ___ and ___."
+        },
+        {
+            "prompt": "My autobiography is a bestseller thanks to the chapter on my wild experiences with ___ and ___."
+        },
+        {
+            "prompt": "To spice up my online dating profile, I added a section about my proficiency in ___ and ___."
+        },
+        {
+            "prompt": "In my will, I've left my loved ones the gift of ___."
+        },
+        {
+            "prompt": "Life's greatest mystery: ___."
+        },
+        {
+            "prompt": "The newest attraction at the funeral home: ___."
+        },
+        {
+            "prompt": "I always carry ___ in my pocket, just in case."
+        },
+        {
+            "prompt": "The most awkward moment at the family reunion was when ___ walked in."
+        },
+        {
+            "prompt": "The real reason the haunted house closed down was because of ___."
+        },
+        {
+            "prompt": "For my next magic trick, I will make ___ disappear!"
+        },
+        {
+            "prompt": "What's the surprise twist in the horror movie about a killer ___?"
+        },
+        {
+            "prompt": "The highlight of my day is usually ___."
+        },
+        {
+            "prompt": "I just discovered my spirit animal is ___."
+        },
+        {
+            "prompt": "The forbidden snack: ___ flavored ice cream."
+        },
+        {
+            "prompt": "In the afterlife, ___ is the currency."
+        },
+        {
+            "prompt": "The real reason the elevator is out of order is because of ___."
+        },
+        {
+            "prompt": "During the zombie apocalypse, I plan to survive by using ___ as a weapon."
+        },
+        {
+            "prompt": "My last words will definitely be ___."
+        }
+    ],
+    "answers": [
+        {
+            "prompt": "Fart"
+        },
+        {
+            "prompt": "Butt"
+        },
+        {
+            "prompt": "Poop"
+        },
+        {
+            "prompt": "Booger"
+        },
+        {
+            "prompt": "Nipple"
+        },
+        {
+            "prompt": "Chainsaw"
+        },
+        {
+            "prompt": "Insanity"
+        },
+        {
+            "prompt": "Dumpster fire"
+        },
+        {
+            "prompt": "Plague"
+        },
+        {
+            "prompt": "Twisted"
+        },
+        {
+            "prompt": "Explosive diarrhea"
+        },
+        {
+            "prompt": "Clown car"
+        },
+        {
+            "prompt": "Genitalia"
+        },
+        {
+            "prompt": "Vomit"
+        },
+        {
+            "prompt": "Morbid"
+        },
+        {
+            "prompt": "Crippling debt"
+        },
+        {
+            "prompt": "Flatulence"
+        },
+        {
+            "prompt": "Absurdity"
+        },
+        {
+            "prompt": "Regrettable tattoo"
+        },
+        {
+            "prompt": "Awkward encounter"
+        },
+        {
+            "prompt": "Lynx"
+        },
+        {
+            "prompt": "Waraxe"
+        },
+        {
+            "prompt": "Great Britain"
+        },
+        {
+            "prompt": "Brexit"
+        },
+        {
+            "prompt": "A lifetime supply of spiders"
+        },
+        {
+            "prompt": "Regrettable tattoos"
+        },
+        {
+            "prompt": "My extensive collection of toenail clippings"
+        },
+        {
+            "prompt": "Unfulfilled dreams"
+        },
+        {
+            "prompt": "Ghost pepper hot sauce"
+        },
+        {
+            "prompt": "Despair"
+        },
+        {
+            "prompt": "Canned laughter"
+        },
+        {
+            "prompt": "Broken dreams"
+        },
+        {
+            "prompt": "Why we exist"
+        },
+        {
+            "prompt": "The sound of one hand clapping"
+        },
+        {
+            "prompt": "Area 51"
+        },
+        {
+            "prompt": "The sock that vanishes in the dryer"
+        },
+        {
+            "prompt": "Interactive grief counseling"
+        },
+        {
+            "prompt": "Coffin karaoke"
+        },
+        {
+            "prompt": "Guess the cause of death game"
+        },
+        {
+            "prompt": "Zombie makeup tutorial"
+        },
+        {
+            "prompt": "Ghost got a call waiting"
+        },
+        {
+            "prompt": "Spectral Wi-Fi issues"
+        },
+        {
+            "prompt": "Poltergeist union strike"
+        },
+        {
+            "prompt": "Ghostbusters intervention"
+        },
+        {
+            "prompt": "Fake alibi cards"
+        },
+        {
+            "prompt": "Emergency supply of sarcasm"
+        },
+        {
+            "prompt": "Pocket-sized therapist"
+        },
+        {
+            "prompt": "Spare coffin nails"
+        },
+        {
+            "prompt": "Cousin Morticia"
+        },
+        {
+            "prompt": "Uncle Gravedigger"
+        },
+        {
+            "prompt": "Aunt Crypt Keeper"
+        },
+        {
+            "prompt": "Zombie Uncle Bob"
+        },
+        {
+            "prompt": "Poltergeist real estate dispute"
+        },
+        {
+            "prompt": "Budget cuts on fake blood"
+        },
+        {
+            "prompt": "Ghost union strike"
+        },
+        {
+            "prompt": "Too many lost souls"
+        },
+        {
+            "prompt": "Inappropriate necromancy stories"
+        },
+        {
+            "prompt": "Serial killer anecdotes"
+        },
+        {
+            "prompt": "Cannibalism-themed jokes"
+        },
+        {
+            "prompt": "Existential dread"
+        },
+        {
+            "prompt": "My will to live"
+        },
+        {
+            "prompt": "Sense of purpose"
+        },
+        {
+            "prompt": "My ex's belongings"
+        },
+        {
+            "prompt": "Your faith in humanity"
+        },
+        {
+            "prompt": "Taxidermist"
+        },
+        {
+            "prompt": "Clown"
+        },
+        {
+            "prompt": "Dentist"
+        },
+        {
+            "prompt": "Accountant"
+        },
+        {
+            "prompt": "Finding spare body parts in the fridge"
+        },
+        {
+            "prompt": "Outliving another houseplant"
+        },
+        {
+            "prompt": "Successfully evading reapers"
+        },
+        {
+            "prompt": "Dark chocolate"
+        },
+        {
+            "prompt": "Zombie sloth"
+        },
+        {
+            "prompt": "Depressed panda"
+        },
+        {
+            "prompt": "Paranoid parrot"
+        },
+        {
+            "prompt": "Cynical cat"
+        },
+        {
+            "prompt": "Bleeding cherry flavored ice cream"
+        },
+        {
+            "prompt": "Coffin Crunch flavored ice cream"
+        },
+        {
+            "prompt": "Midnight Mist flavored ice cream"
+        },
+        {
+            "prompt": "Cursed caramel flavored ice cream"
+        },
+        {
+            "prompt": "Soul coins"
+        },
+        {
+            "prompt": "Regretful pennies"
+        },
+        {
+            "prompt": "Ghostly gold bars"
+        },
+        {
+            "prompt": "Karma credit cards"
+        },
+        {
+            "prompt": "How to Carve Out Success"
+        },
+        {
+            "prompt": "Mindfulness in Mayhem"
+        },
+        {
+            "prompt": "Positive Slashing"
+        },
+        {
+            "prompt": "The Art of Disembowelment"
+        },
+        {
+            "prompt": "Ghostly joyrides"
+        },
+        {
+            "prompt": "Demonic possession"
+        },
+        {
+            "prompt": "Excessive elevator music complaints"
+        },
+        {
+            "prompt": "Haunted buttons"
+        },
+        {
+            "prompt": "Sarcasm grenades"
+        },
+        {
+            "prompt": "Canned laughter blasters"
+        },
+        {
+            "prompt": "Pillow fort barricades"
+        },
+        {
+            "prompt": "Killer puns"
+        },
+        {
+            "prompt": "Spontaneous disco dancing"
+        },
+        {
+            "prompt": "Telepathic communication with plants"
+        },
+        {
+            "prompt": "Chronic invisibility"
+        },
+        {
+            "prompt": "Existential enlightenment"
+        },
+        {
+            "prompt": "I left a million dollars under the—"
+        },
+        {
+            "prompt": "Is this gluten-free?"
+        },
+        {
+            "prompt": "I never liked your cooking anyway."
+        },
+        {
+            "prompt": "Just delete my browser history."
+        }
+    ]
+}
