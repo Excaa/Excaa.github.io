@@ -5,25 +5,10 @@
       "assets": [
         {
           "alias": [
-            "fonts/Doto_Rounded-ExtraBold.ttf"
+            "gradient.png"
           ],
           "src": [
-            "fonts/Doto_Rounded-ExtraBold.woff2"
-          ],
-          "data": {
-            "tags": {
-              "wf": true,
-              "family": "Doto_Rounded-ExtraBold"
-            },
-            "family": "Doto_Rounded-ExtraBold"
-          }
-        },
-        {
-          "alias": [
-            "models/baubles/christmas-present-sack.glb"
-          ],
-          "src": [
-            "models/baubles/christmas-present-sack.glb"
+            "gradient.png"
           ],
           "data": {
             "tags": {}
@@ -31,10 +16,10 @@
         },
         {
           "alias": [
-            "models/baubles/christmas-snow-globe.glb"
+            "snowglobe.png"
           ],
           "src": [
-            "models/baubles/christmas-snow-globe.glb"
+            "snowglobe.png"
           ],
           "data": {
             "tags": {}
@@ -42,10 +27,10 @@
         },
         {
           "alias": [
-            "models/baubles/christmas-wreath-set.glb"
+            "snowglobe_glow.png"
           ],
           "src": [
-            "models/baubles/christmas-wreath-set.glb"
+            "snowglobe_glow.png"
           ],
           "data": {
             "tags": {}
@@ -53,10 +38,10 @@
         },
         {
           "alias": [
-            "models/baubles/giant-christmas-present.glb"
+            "text_en.png"
           ],
           "src": [
-            "models/baubles/giant-christmas-present.glb"
+            "text_en.png"
           ],
           "data": {
             "tags": {}
@@ -64,472 +49,10 @@
         },
         {
           "alias": [
-            "models/baubles/LICENSE.txt"
+            "text_fi.png"
           ],
           "src": [
-            "models/baubles/LICENSE.txt"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/baubles/light-up-reindeer-set.glb"
-          ],
-          "src": [
-            "models/baubles/light-up-reindeer-set.glb"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/baubles/README.txt"
-          ],
-          "src": [
-            "models/baubles/README.txt"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/candy/giant-gumball-machine.glb"
-          ],
-          "src": [
-            "models/candy/giant-gumball-machine.glb"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/candy/gingerbread-guard.glb"
-          ],
-          "src": [
-            "models/candy/gingerbread-guard.glb"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/candy/ice-cream-cone-tower.glb"
-          ],
-          "src": [
-            "models/candy/ice-cream-cone-tower.glb"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/candy/LICENSE.txt"
-          ],
-          "src": [
-            "models/candy/LICENSE.txt"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/candy/README.txt"
-          ],
-          "src": [
-            "models/candy/README.txt"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/village/christmas-carousel.glb"
-          ],
-          "src": [
-            "models/village/christmas-carousel.glb"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/village/christmas-department-store.glb"
-          ],
-          "src": [
-            "models/village/christmas-department-store.glb"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/village/christmas-ornament-shop.glb"
-          ],
-          "src": [
-            "models/village/christmas-ornament-shop.glb"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/village/christmas-post-office.glb"
-          ],
-          "src": [
-            "models/village/christmas-post-office.glb"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/village/christmas-townhouse-row.glb"
-          ],
-          "src": [
-            "models/village/christmas-townhouse-row.glb"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/village/christmas-toy-shop.glb"
-          ],
-          "src": [
-            "models/village/christmas-toy-shop.glb"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/village/christmas-tree-lot.glb"
-          ],
-          "src": [
-            "models/village/christmas-tree-lot.glb"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/village/christmas-village-arch.glb"
-          ],
-          "src": [
-            "models/village/christmas-village-arch.glb"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/village/christmas-village-bakery.glb"
-          ],
-          "src": [
-            "models/village/christmas-village-bakery.glb"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/village/christmas-village-street-set.glb"
-          ],
-          "src": [
-            "models/village/christmas-village-street-set.glb"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/village/frozen-village-fountain.glb"
-          ],
-          "src": [
-            "models/village/frozen-village-fountain.glb"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/village/LICENSE.txt"
-          ],
-          "src": [
-            "models/village/LICENSE.txt"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/village/README.txt"
-          ],
-          "src": [
-            "models/village/README.txt"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/village/snowy-christmas-house.glb"
-          ],
-          "src": [
-            "models/village/snowy-christmas-house.glb"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/village/snowy-christmas-inn.glb"
-          ],
-          "src": [
-            "models/village/snowy-christmas-inn.glb"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/village/snowy-christmas-water-mill.glb"
-          ],
-          "src": [
-            "models/village/snowy-christmas-water-mill.glb"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/village/snowy-village-station.glb"
-          ],
-          "src": [
-            "models/village/snowy-village-station.glb"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/village/snowy-village-well.glb"
-          ],
-          "src": [
-            "models/village/snowy-village-well.glb"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/winter/cozy-penguin-pet.glb"
-          ],
-          "src": [
-            "models/winter/cozy-penguin-pet.glb"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/winter/decorated-christmas-tree.glb"
-          ],
-          "src": [
-            "models/winter/decorated-christmas-tree.glb"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/winter/gingerbread-house.glb"
-          ],
-          "src": [
-            "models/winter/gingerbread-house.glb"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/winter/holiday-sleigh.glb"
-          ],
-          "src": [
-            "models/winter/holiday-sleigh.glb"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/winter/holiday-toy-train.glb"
-          ],
-          "src": [
-            "models/winter/holiday-toy-train.glb"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/winter/holiday-treats-set.glb"
-          ],
-          "src": [
-            "models/winter/holiday-treats-set.glb"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/winter/hot-cocoa-stand.glb"
-          ],
-          "src": [
-            "models/winter/hot-cocoa-stand.glb"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/winter/LICENSE.txt"
-          ],
-          "src": [
-            "models/winter/LICENSE.txt"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/winter/low-poly-holiday-decorations.glb"
-          ],
-          "src": [
-            "models/winter/low-poly-holiday-decorations.glb"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/winter/low-poly-reindeer.glb"
-          ],
-          "src": [
-            "models/winter/low-poly-reindeer.glb"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/winter/low-poly-snowman-set.glb"
-          ],
-          "src": [
-            "models/winter/low-poly-snowman-set.glb"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/winter/polar-bear-cub-pet.glb"
-          ],
-          "src": [
-            "models/winter/polar-bear-cub-pet.glb"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/winter/README.txt"
-          ],
-          "src": [
-            "models/winter/README.txt"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/winter/toy-workshop-bench.glb"
-          ],
-          "src": [
-            "models/winter/toy-workshop-bench.glb"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "models/winter/winter-market-stall.glb"
-          ],
-          "src": [
-            "models/winter/winter-market-stall.glb"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "snow-fresh-snow-1024-color.jpg"
-          ],
-          "src": [
-            "snow-fresh-snow-1024-color.jpg"
-          ],
-          "data": {
-            "tags": {}
-          }
-        },
-        {
-          "alias": [
-            "snow-fresh-snow-1024-normal-gl.png"
-          ],
-          "src": [
-            "snow-fresh-snow-1024-normal-gl.png"
+            "text_fi.png"
           ],
           "data": {
             "tags": {}

@@ -1,23 +1,23 @@
 {
   "frames": {
-    "dash.png": {
+    "snow.png": {
       "frame": {
         "x": 2,
         "y": 2,
-        "w": 118,
-        "h": 118
+        "w": 16,
+        "h": 16
       },
       "rotated": false,
-      "trimmed": true,
+      "trimmed": false,
       "spriteSourceSize": {
-        "x": 5,
-        "y": 5,
-        "w": 118,
-        "h": 118
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
       },
       "sourceSize": {
-        "w": 128,
-        "h": 128
+        "w": 16,
+        "h": 16
       }
     }
   },
@@ -28,8 +28,8 @@
     "image": "ui@0.5x.png",
     "format": "RGBA8888",
     "size": {
-      "w": 122,
-      "h": 122
+      "w": 20,
+      "h": 20
     },
     "scale": 0.5,
     "related_multi_packs": []
